@@ -90,4 +90,3 @@ node kanji.js --help
 - Judul topik Sakumi memakai label Vietnam dari aplikasi sumber.
 - Data SVG stroke order (`kanji.path`) tidak disertakan.
 - Audio membutuhkan internet; fitur lain berjalan offline.
-- Data milik aplikasi sumber; repo ini adalah alat belajar untuk penggunaan pribadi.
